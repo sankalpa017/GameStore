@@ -1,0 +1,29 @@
+.logo{
+  width: 100px;
+  margin-right: 10px;
+}
+
+.cart-logo{
+  width: 80px;
+  margin-right: 10px;
+  margin-top: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid black;
+}
+
+.cart-quantity{
+  position: absolute;
+  z-index: 2;
+  top: 35px;
+  right: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+}

@@ -1,0 +1,31 @@
+
+@media (min-width: 945.02px) {
+  .products-grid{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns:400px 400px;
+    place-content: space-evenly;
+    row-gap: 100px;
+  }
+}
+
+
+@media (min-width: 688.02px) and (max-width: 945px) {
+  .products-grid{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns:300px 300px;
+    place-content: space-evenly;
+    row-gap: 100px;
+  }
+}
+
+@media (max-width: 688px) {
+  .products-grid{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns:400px;
+    place-content: space-evenly;
+    row-gap: 100px;
+  }
+}

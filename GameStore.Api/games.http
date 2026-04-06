@@ -1,0 +1,30 @@
+@hostname = http://localhost:5129
+
+GET {{hostname}}/games
+
+###
+GET {{hostname}}/games/2
+
+###
+POST {{hostname}}/cart
+Content-Type: application/json
+
+{
+  "gameId": 2,
+  "quantity": 3
+}
+
+###
+GET {{hostname}}/cart
+
+###
+DELETE {{hostname}}/cart/22
+
+###
+PUT {{hostname}}/cart 
+Content-Type: application/json
+
+{
+  "id": 14,
+  "quantity": 10
+}
