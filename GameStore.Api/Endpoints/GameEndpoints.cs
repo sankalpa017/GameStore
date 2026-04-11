@@ -7,6 +7,7 @@ namespace GameStore.Api.Endpoints;
 
 public static class GameEndpoints
 { 
+
   const string GetGameEndPointName = "GetGameEndpointName";
   public static void MapGameEndpoints (this WebApplication app)
   {
@@ -138,5 +139,4 @@ public static class GameEndpoints
       return Results.NoContent();
     });
   }
-
 }
